@@ -2,4 +2,5 @@
 * make TPM optional
 * use venv (or similar) to install python dependencies 
 * use popcon
+* internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh

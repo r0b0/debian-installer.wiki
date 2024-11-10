@@ -7,6 +7,7 @@
 * switch to use same password for everything
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
+* error checking in installer.sh
 
 # backports packages
 ```

@@ -8,6 +8,7 @@
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
 * error checking in installer.sh
+* review list of firmware packages; remove if not needed for installation; add if new was added to debian archives
 
 # backports packages
 ```

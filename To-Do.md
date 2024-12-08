@@ -2,6 +2,7 @@
 * select packages from backports individually
 * make TPM optional
 * use wayland in the installer
+* switch to python3-flask-sockets (included in debian) from flask-sock
 * use venv to install python dependencies 
 * use popcon
 * switch to use same password for everything

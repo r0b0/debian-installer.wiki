@@ -1,7 +1,8 @@
 # tasks
-* select packages from backports individually
-* make TPM optional
-* use wayland in the installer
+* ✓ select packages from backports individually - [365a148a](https://github.com/r0b0/debian-installer/commit/365a148a75fc3a4d623e06ec61affa0e9eebdbb0)
+* ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
+* ✓ use wayland in the installer - default in trixie
+* check why grub is installed and remove it
 * switch to python3-flask-sockets (included in debian) from flask-sock
 * use venv to install python dependencies 
 * use popcon
@@ -11,6 +12,7 @@
 * error checking in installer.sh
 * use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts
 * review list of firmware packages; remove if not needed for installation; add if new was added to debian archives
+* selection between systemd-networkd and network manager
 
 # backports packages
 ```

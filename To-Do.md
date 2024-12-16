@@ -6,7 +6,7 @@
 * switch to python3-flask-sockets (included in debian) from flask-sock
 * use venv to install python dependencies 
 * use popcon
-* switch to use same password for everything
+* ✓ switch to use same password for everything [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
 * error checking in installer.sh

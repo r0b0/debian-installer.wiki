@@ -13,6 +13,7 @@
 * use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts
 * review list of firmware packages; remove if not needed for installation; add if new was added to debian archives
 * selection between systemd-networkd and network manager
+* use 19 as compression level
 
 # backports packages
 ```

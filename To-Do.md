@@ -15,6 +15,7 @@
 * review list of firmware packages; remove if not needed for installation; add if new was added to debian archives
 * selection between systemd-networkd and network manager
 * use 19 as compression level
+* use apt autoremove
 
 # backports packages
 ```

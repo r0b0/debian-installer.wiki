@@ -1,4 +1,4 @@
-# tasks
+# trixie tasks
 * select packages from backports individually - [365a148a](https://github.com/r0b0/debian-installer/commit/365a148a75fc3a4d623e06ec61affa0e9eebdbb0) - do not try to use pinning, just run apt install with -t *-backports
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie
@@ -11,8 +11,8 @@
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
 * error checking in installer.sh
-* use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts
-* review list of firmware packages; remove if not needed for installation; add if new was added to debian archives
+* ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
+* ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
 * selection between systemd-networkd and network manager
 * use 19 as compression level
 * use apt autoremove

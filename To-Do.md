@@ -17,6 +17,7 @@
 * use 19 as compression level
 * use apt autoremove
 * `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
+* disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions
 
 # backports packages
 ```

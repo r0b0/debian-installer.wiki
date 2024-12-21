@@ -16,6 +16,7 @@
 * selection between systemd-networkd and network manager
 * use 19 as compression level
 * use apt autoremove
+* `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
 
 # backports packages
 ```

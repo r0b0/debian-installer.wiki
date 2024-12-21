@@ -2,22 +2,22 @@
 * select packages from backports individually - [365a148a](https://github.com/r0b0/debian-installer/commit/365a148a75fc3a4d623e06ec61affa0e9eebdbb0) - do not try to use pinning, just run apt install with -t *-backports
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie
-* `The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.` https://vueschool.io/articles/vuejs-tutorials/the-cjs-build-of-vites-node-api-is-deprecated/
+* ✓ `The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.` https://vueschool.io/articles/vuejs-tutorials/the-cjs-build-of-vites-node-api-is-deprecated/ - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
-* switch to python3-flask-sockets (included in debian) from flask-sock
+* ~~switch to python3-flask-sockets (included in debian) from flask-sock~~ maybe not, looks like it sucks
 * use venv to install python dependencies 
 * use popcon
-* ✓ switch to use same password for everything [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
+* ✓ switch to use same password for everything - [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
 * error checking in installer.sh
-* ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
-* ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
+* ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts - [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
+* ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives - [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
 * selection between systemd-networkd and network manager
-* use 19 as compression level
+* ✓ use 19 as compression level - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * use apt autoremove
 * `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
-* disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions
+* ✓ disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 
 # backports packages
 ```

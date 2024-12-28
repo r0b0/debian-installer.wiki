@@ -5,7 +5,7 @@
 * ✓ `The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.` https://vueschool.io/articles/vuejs-tutorials/the-cjs-build-of-vites-node-api-is-deprecated/ - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
 * ~~switch to python3-flask-sockets (included in debian) from flask-sock~~ maybe not, looks like it sucks
-* use venv to install python dependencies 
+* ✓ use venv to install python dependencies  - [530384be](https://github.com/r0b0/debian-installer/commit/530384be0de34ff39996a3cc39739a5e26ea1cbd)
 * use popcon
 * ✓ switch to use same password for everything - [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
 * internationalization of the GUI

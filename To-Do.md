@@ -18,6 +18,7 @@
 * use apt autoremove
 * `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
 * ✓ disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
+* instruct the user to shutdown, remove installation USB drive after the installation is finished successfully (add a shutdown button to the GUI?)
 
 # backports packages
 ```

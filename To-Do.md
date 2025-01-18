@@ -10,7 +10,7 @@
 * ✓ switch to use same password for everything - [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
-* error checking in installer.sh
+* ✓ error checking in installer.sh - [7d254ade](https://github.com/r0b0/debian-installer/commit/7d254ade2df98ee8f0997f65cd554f52f08fd281)
 * ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts - [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
 * ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives - [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
 * selection between systemd-networkd and network manager

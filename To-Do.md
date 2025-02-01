@@ -1,24 +1,24 @@
 # trixie tasks
+* use [popcon](https://packages.debian.org/trixie/popularity-contest)
+* add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance)
+* support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22)
+* selection between systemd-networkd and network manager
+* internationalization of the GUI
+* do not assume partition numbering in make_installer_image*.sh
+* use apt autoremove
+* `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
+* `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
+* check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie
 * ✓ `The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.` https://vueschool.io/articles/vuejs-tutorials/the-cjs-build-of-vites-node-api-is-deprecated/ - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
-* check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
 * ~~switch to python3-flask-sockets (included in debian) from flask-sock~~ maybe not, looks like it sucks
 * ✓ use venv to install python dependencies  - [530384be](https://github.com/r0b0/debian-installer/commit/530384be0de34ff39996a3cc39739a5e26ea1cbd)
-* use popcon
 * ✓ switch to use same password for everything - [d78102d9](https://github.com/r0b0/debian-installer/commit/d78102d9a5a6d4f50b0127cd550db78af0d51bc3)
-* internationalization of the GUI
-* do not assume partition numbering in make_installer_image*.sh
 * ✓ error checking in installer.sh - [7d254ade](https://github.com/r0b0/debian-installer/commit/7d254ade2df98ee8f0997f65cd554f52f08fd281)
 * ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts - [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
 * ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives - [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
-* selection between systemd-networkd and network manager
 * ✓ use 19 as compression level - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
-* use apt autoremove
-* `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
 * ✓ disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * ✓ instruct the user to shutdown, remove installation USB drive after the installation is finished successfully ~~(add a shutdown button to the GUI?)~~ - [772c2115](https://github.com/r0b0/debian-installer/commit/772c211530e6492818023f4fd9b0592b59ddad3d)
-* support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22)
-* `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
-* add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance)

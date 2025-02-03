@@ -1,4 +1,5 @@
 # trixie tasks
+* use [deb822](https://manpages.debian.org/unstable/apt/sources.list.5.en.html) sources list 
 * use [popcon](https://packages.debian.org/trixie/popularity-contest)
 * add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance)
 * support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22)

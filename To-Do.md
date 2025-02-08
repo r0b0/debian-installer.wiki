@@ -9,6 +9,7 @@
 * use apt autoremove
 * `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
 * `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
+* save network manager configuration from the live system to the installed system to have wifi connected after the installation
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)

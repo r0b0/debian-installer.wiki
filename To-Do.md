@@ -1,9 +1,5 @@
 # trixie tasks
-* use [deb822](https://manpages.debian.org/unstable/apt/sources.list.5.en.html) sources list 
 * use [popcon](https://packages.debian.org/trixie/popularity-contest)
-* add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance)
-* support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22)
-* `dpkg --add-architecture i386`
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
@@ -25,3 +21,7 @@
 * ✓ use 19 as compression level - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * ✓ disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * ✓ instruct the user to shutdown, remove installation USB drive after the installation is finished successfully ~~(add a shutdown button to the GUI?)~~ - [772c2115](https://github.com/r0b0/debian-installer/commit/772c211530e6492818023f4fd9b0592b59ddad3d)
+* ✓ use [deb822](https://manpages.debian.org/unstable/apt/sources.list.5.en.html) sources list - [ce59a085](https://github.com/r0b0/debian-installer/commit/ce59a085496272a24551e99f5c9ce31adb05583a)
+* ✓ add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance) - [ce59a085](https://github.com/r0b0/debian-installer/commit/ce59a085496272a24551e99f5c9ce31adb05583a)
+* ✓ support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22) [7cb503ee](https://github.com/r0b0/debian-installer/commit/7cb503ee6778d316f5de9d100cf858b97c10d023), [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
+* ✓ `dpkg --add-architecture i386` - [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)

@@ -3,6 +3,7 @@
 * use [popcon](https://packages.debian.org/trixie/popularity-contest)
 * add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance)
 * support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22)
+* `dpkg --add-architecture i386`
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh

@@ -3,7 +3,6 @@
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
-* use apt autoremove
 * `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
 * `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
@@ -19,9 +18,10 @@
 * ✓ use [mountpoint](https://man7.org/linux/man-pages/man1/mountpoint.1.html) to check if dir is mounted instead of grep /proc/mounts - [c70b7c42](https://github.com/r0b0/debian-installer/commit/c70b7c42419b07d4873fa9afe51ab39147d22136)
 * ✓ review list of firmware packages; remove if not needed for installation; add if new was added to debian archives - [f8d2e478](https://github.com/r0b0/debian-installer/commit/f8d2e478da0e469f4bd11bc4b085f7a5f46ac9a2)
 * ✓ use 19 as compression level - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
-* ✓ disable/configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
+* ✓ ~~disable/~~ configure plasma 6 welcome center https://invent.kde.org/plasma/plasma-welcome#for-live-distributions - [1d0290a4](https://github.com/r0b0/debian-installer/commit/1d0290a45971e9216ea606d2d0a3f18eb4ca060c)
 * ✓ instruct the user to shutdown, remove installation USB drive after the installation is finished successfully ~~(add a shutdown button to the GUI?)~~ - [772c2115](https://github.com/r0b0/debian-installer/commit/772c211530e6492818023f4fd9b0592b59ddad3d)
 * ✓ use [deb822](https://manpages.debian.org/unstable/apt/sources.list.5.en.html) sources list - [ce59a085](https://github.com/r0b0/debian-installer/commit/ce59a085496272a24551e99f5c9ce31adb05583a)
 * ✓ add [btrfsmaintenance](https://packages.debian.org/trixie/btrfsmaintenance) - [ce59a085](https://github.com/r0b0/debian-installer/commit/ce59a085496272a24551e99f5c9ce31adb05583a)
 * ✓ support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22) [7cb503ee](https://github.com/r0b0/debian-installer/commit/7cb503ee6778d316f5de9d100cf858b97c10d023), [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ `dpkg --add-architecture i386` - [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
+* ✓ use apt autoremove - [45b6e921](https://github.com/r0b0/debian-installer/commit/45b6e921f770292ed9751fe550cd4308f49ab371)

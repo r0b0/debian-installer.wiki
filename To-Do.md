@@ -25,3 +25,6 @@
 * ✓ support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22) [7cb503ee](https://github.com/r0b0/debian-installer/commit/7cb503ee6778d316f5de9d100cf858b97c10d023), [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ `dpkg --add-architecture i386` - [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ use apt autoremove - [45b6e921](https://github.com/r0b0/debian-installer/commit/45b6e921f770292ed9751fe550cd4308f49ab371)
+
+## popcon debconf
+`echo "popularity-contest      popularity-contest/participate  boolean true" | debconf-set-selections`

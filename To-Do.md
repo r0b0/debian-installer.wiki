@@ -1,5 +1,5 @@
 # trixie tasks
-* use [popcon](https://packages.debian.org/trixie/popularity-contest)
+
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
@@ -7,6 +7,9 @@
 * `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
+
+## done
+
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie
@@ -25,6 +28,7 @@
 * ✓ support [nvidia-driver](https://wiki.debian.org/NvidiaGraphicsDrivers#Debian_12_.22Bookworm.22) [7cb503ee](https://github.com/r0b0/debian-installer/commit/7cb503ee6778d316f5de9d100cf858b97c10d023), [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ `dpkg --add-architecture i386` - [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ use apt autoremove - [45b6e921](https://github.com/r0b0/debian-installer/commit/45b6e921f770292ed9751fe550cd4308f49ab371)
+* ✓ use [popcon](https://packages.debian.org/trixie/popularity-contest) - [34efe55c](https://github.com/r0b0/debian-installer/commit/34efe55c92f429b3fe651bf8afce3d490ffa40e7)
 
 ## popcon debconf
 `echo "popularity-contest      popularity-contest/participate  boolean true" | debconf-set-selections`

@@ -1,5 +1,6 @@
 # trixie tasks
 
+* add "device already encrypted" switch which would skip the luks encryption
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh

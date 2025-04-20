@@ -4,13 +4,10 @@
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
-* `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh
-* `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
 
 ## done
-
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie
@@ -30,16 +27,5 @@
 * ✓ `dpkg --add-architecture i386` - [75022b5c](https://github.com/r0b0/debian-installer/commit/75022b5c51b9409806c8732096efcbfab59adc58)
 * ✓ use apt autoremove - [45b6e921](https://github.com/r0b0/debian-installer/commit/45b6e921f770292ed9751fe550cd4308f49ab371)
 * ✓ use [popcon](https://packages.debian.org/trixie/popularity-contest) - [34efe55c](https://github.com/r0b0/debian-installer/commit/34efe55c92f429b3fe651bf8afce3d490ffa40e7)
-
-## popcon debconf
-`echo "popularity-contest      popularity-contest/participate  boolean true" | debconf-set-selections`
-
-Participate in the package usage survey?
-
-The system may anonymously supply the distribution developers with statistics about the most used packages on this system.
-This information influences decisions such as which packages should go on the first distribution CD.
-
-If you choose to participate, the automatic submission script will run once every week, sending statistics to the distribution developers.
-The collected statistics can be viewed on https://popcon.debian.org/
-
-This choice can be later modified by running `dpkg-reconfigure popularity-contest`
+* ✓ `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh [545ad2c1](https://github.com/r0b0/debian-installer/commit/545ad2c1d3eb58ea03a5dd5318622731733d5294)
+* ✓ `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh [545ad2c1](https://github.com/r0b0/debian-installer/commit/545ad2c1d3eb58ea03a5dd5318622731733d5294)

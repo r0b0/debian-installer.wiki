@@ -1,11 +1,13 @@
 # trixie tasks
 
+* rewrite the http backend from python to golang
 * add "device already encrypted" switch which would skip the luks encryption
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
+  * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot): `apt install systemd-boot grub-efi-amd64-signed-`
 
 ## done
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)

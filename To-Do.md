@@ -1,7 +1,8 @@
-# trixie tasks
+# open tasks
 
+* add "device already encrypted" switch which would skip the luks encryption - in progress [db487106](https://github.com/r0b0/debian-installer/commit/db48710653bb287811b14153c0bb23fcb4b5fca3)
+* run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 
-* add "device already encrypted" switch which would skip the luks encryption
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
   * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot): `apt install systemd-boot grub-efi-amd64-signed-` and/or `apt install systemd-boot shim-signed`
 * selection between systemd-networkd and network manager
@@ -9,7 +10,7 @@
 * do not assume partition numbering in make_installer_image*.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
 
-## done
+# done
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
 * ✓ make TPM optional - [897b861b](https://github.com/r0b0/debian-installer/commit/897b861be9349f078ef88ac533d61a776e94f588)
 * ✓ use wayland in the installer - default in trixie

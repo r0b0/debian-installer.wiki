@@ -1,10 +1,9 @@
 # open tasks
 
-* add "device already encrypted" switch which would skip the luks encryption - in progress [db487106](https://github.com/r0b0/debian-installer/commit/db48710653bb287811b14153c0bb23fcb4b5fca3)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
-  * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot): `apt install systemd-boot grub-efi-amd64-signed-` and/or `apt install systemd-boot shim-signed`
+  * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * do not assume partition numbering in make_installer_image*.sh
@@ -33,3 +32,4 @@
 * ✓ `dracut[E]: Module 'systemd-cryptsetup' depends on module 'dm', which can't be installed` in make_image_2.sh [545ad2c1](https://github.com/r0b0/debian-installer/commit/545ad2c1d3eb58ea03a5dd5318622731733d5294)
 * ✓ `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh [545ad2c1](https://github.com/r0b0/debian-installer/commit/545ad2c1d3eb58ea03a5dd5318622731733d5294)
 * ✓ rewrite the http backend from python to golang [c4dc6c16](https://github.com/r0b0/debian-installer/commit/c4dc6c16e745b3c272e68bfdfa483e8de576b212)
+* ✓ add "device already encrypted" switch which would skip the luks encryption

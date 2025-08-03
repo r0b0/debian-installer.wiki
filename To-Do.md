@@ -1,6 +1,7 @@
 # open tasks
 
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
+* use btrfs send/receive instead of dd
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
   * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)

@@ -2,6 +2,7 @@
 
 * add instructions to set Swap Size to 0 to disable swap
 * allow download of LUKS key file
+* add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
 * use btrfs send/receive instead of dd
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 

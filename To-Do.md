@@ -1,5 +1,7 @@
 # open tasks
 
+* add instructions to set Swap Size to 0 to disable swap
+* allow download of LUKS key file
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
 * use btrfs send/receive instead of dd
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 

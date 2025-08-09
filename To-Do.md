@@ -2,6 +2,7 @@
 
 * add instructions to set Swap Size to 0 to disable swap
 * allow download of LUKS key file
+* use [systemd-firstboot](https://www.freedesktop.org/software/systemd/man/latest/systemd-firstboot.html#) to set up basic stuff instead of trying to invent all the wheels
 * add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
 * use btrfs send/receive instead of dd

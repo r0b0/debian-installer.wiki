@@ -1,11 +1,8 @@
 # open tasks
 
-* add instructions to set Swap Size to 0 to disable swap
 * allow download of LUKS key file
-* use [systemd-firstboot](https://www.freedesktop.org/software/systemd/man/latest/systemd-firstboot.html#) to set up basic stuff instead of trying to invent all the wheels
 * add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
-* use btrfs send/receive instead of dd
 * use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans 
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
   * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)
@@ -38,3 +35,6 @@
 * ✓ `BTRFS error (device vdb3): balance: mixed groups data and metadata options must be the same` in make_image_2.sh [545ad2c1](https://github.com/r0b0/debian-installer/commit/545ad2c1d3eb58ea03a5dd5318622731733d5294)
 * ✓ rewrite the http backend from python to golang [c4dc6c16](https://github.com/r0b0/debian-installer/commit/c4dc6c16e745b3c272e68bfdfa483e8de576b212)
 * ✓ add "device already encrypted" switch which would skip the luks encryption
+* ✓ use btrfs send/receive instead of dd [18d0590c](https://github.com/r0b0/debian-installer/commit/18d0590c0b8cc1bd6c9eb7ac079eed213d6f819f)
+* ✓ add instructions to set Swap Size to 0 to disable swap - [c99829be](https://github.com/r0b0/debian-installer/commit/c99829be9f5a33c671381c68d35b47e1391e6bd7)
+* ✓ use [systemd-firstboot](https://www.freedesktop.org/software/systemd/man/latest/systemd-firstboot.html#) to set up basic stuff instead of trying to invent all the wheels - [ceaea26a](https://github.com/r0b0/debian-installer/commit/ceaea26a1181d0f46e9309ea00aaf007ffb46a9f)

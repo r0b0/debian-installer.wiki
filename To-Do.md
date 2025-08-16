@@ -19,6 +19,16 @@ from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-nativ
     chroot ${target} locale-gen || exit 1
     echo "LANG=en_US.UTF-8" > ${target}/etc/default/locale || exit 1
 
+or the debian way:
+
+    echo "locales locales/locales_to_be_generated multiselect     en_US.UTF-8 UTF-8" | debconf-set-selections
+
+## hosts
+
+    127.0.0.1       localhost
+    127.0.1.1       debian2025
+
+
 ## flatpack
 from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-native-encryption.sh#L611C1-L629C3
 

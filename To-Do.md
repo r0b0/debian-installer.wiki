@@ -1,5 +1,8 @@
 # open tasks
 
+* switch to Unified Kernel Images
+  * https://copyninja.in/blog/enable_ukify_debian.html
+  * https://gist.github.com/volschin/cde92c5cbfc845abedfcec141df5e541
 * use systemd-nspawn instead of manual bind-mounts and chroots - see https://github.com/quantarion/debian-installer-script/blob/main/my_installer.sh
 * allow download of LUKS key file
 * add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)

@@ -1,33 +1,14 @@
 # open tasks
 
+* use systemd-nspawn instead of manual bind-mounts and chroots - see https://github.com/quantarion/debian-installer-script/blob/main/my_installer.sh
 * allow download of LUKS key file
 * add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
-* use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans
-* use [systemd-growfs](https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#x-systemd.growfs) instead of custom grow_installer_filesystem.service
 * check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
   * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
-* do not assume partition numbering in make_installer_image*.sh
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
-
-## locales
-from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-native-encryption.sh#L543
-
-    echo "en_US.UTF-8 UTF-8" > ${target}/etc/locale.gen || exit 1
-    chroot ${target} locale-gen || exit 1
-    echo "LANG=en_US.UTF-8" > ${target}/etc/default/locale || exit 1
-
-or the debian way:
-
-    echo "locales locales/locales_to_be_generated multiselect     en_US.UTF-8 UTF-8" | debconf-set-selections
-
-## hosts
-
-    127.0.0.1       localhost
-    127.0.1.1       debian2025
-
 
 ## flatpack
 from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-native-encryption.sh#L611C1-L629C3
@@ -80,3 +61,8 @@ from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-nativ
 * ✓ use btrfs send/receive instead of dd [18d0590c](https://github.com/r0b0/debian-installer/commit/18d0590c0b8cc1bd6c9eb7ac079eed213d6f819f)
 * ✓ add instructions to set Swap Size to 0 to disable swap - [c99829be](https://github.com/r0b0/debian-installer/commit/c99829be9f5a33c671381c68d35b47e1391e6bd7)
 * ✓ use [systemd-firstboot](https://www.freedesktop.org/software/systemd/man/latest/systemd-firstboot.html#) to set up basic stuff instead of trying to invent all the wheels - [ceaea26a](https://github.com/r0b0/debian-installer/commit/ceaea26a1181d0f46e9309ea00aaf007ffb46a9f)
+* ✓ use [systemd-repart](https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html) ([file format](https://www.freedesktop.org/software/systemd/man/latest/repart.d.html)) instead of fdisk shenanigans - [e0183888](https://github.com/r0b0/debian-installer/commit/e0183888a41a10ac83e587bb2cd97e44f5e9a6e9)
+* ✓ use [systemd-growfs](https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#x-systemd.growfs) instead of custom grow_installer_filesystem.service - [e0183888](https://github.com/r0b0/debian-installer/commit/e0183888a41a10ac83e587bb2cd97e44f5e9a6e9)
+* ✓ do not assume partition numbering in make_installer_image*.sh
+* ✓ locales
+* ✓ hosts file

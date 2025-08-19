@@ -1,6 +1,7 @@
 # open tasks
 
 * **bug:** both `dracut` and `zz-systemd-boot` in `/etc/kernel/postinst.d` end up calling dracut so it runs 2x
+  * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1095646
 * switch to Unified Kernel Images
   * https://copyninja.in/blog/enable_ukify_debian.html
   * https://gist.github.com/volschin/cde92c5cbfc845abedfcec141df5e541

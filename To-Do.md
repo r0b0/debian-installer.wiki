@@ -1,17 +1,20 @@
 # open tasks
 
-* **bug:** both `dracut` and `zz-systemd-boot` in `/etc/kernel/postinst.d` end up calling dracut so it runs 2x
-  * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1095646
-* switch to Unified Kernel Images
-  * https://copyninja.in/blog/enable_ukify_debian.html
-  * https://gist.github.com/volschin/cde92c5cbfc845abedfcec141df5e541
+* change the mounts from recursive to only
+  * /dev
+  * /sys
+  * /proc
+  * /sys/firmware/efi/efivars
+  * /run
+  * /var/tmp
+* dracut runs 2x in the installer
+  * from kernel post-install
+  * from dracut post-install
 * add a [progressbar](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/progress) to the GUI 
 * use systemd-nspawn instead of manual bind-mounts and chroots - see https://github.com/quantarion/debian-installer-script/blob/main/my_installer.sh
 * allow download of LUKS key file
 * add (configurable) CORS to the backend so that the frontend can be run from the web (e.g. github pages)
 * run all scripts through [shellcheck](https://packages.debian.org/trixie/shellcheck)
-* check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
-  * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
@@ -72,3 +75,10 @@ from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-nativ
 * ✓ do not assume partition numbering in make_installer_image*.sh
 * ✓ locales
 * ✓ hosts file
+* ✓ switch to Unified Kernel Images
+  * https://copyninja.in/blog/enable_ukify_debian.html
+  * https://gist.github.com/volschin/cde92c5cbfc845abedfcec141df5e541
+* ✓ **bug:** both `dracut` and `zz-systemd-boot` in `/etc/kernel/postinst.d` end up calling dracut so it runs 2x
+  * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1095646
+* ✓ check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
+  * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)

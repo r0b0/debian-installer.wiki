@@ -40,7 +40,7 @@ The above is chain of trust is called Fully Authenticated Boot and is available 
 
 We will enable the Fully Authenticated Boot on a debian system installed by the Opinionated Debian Installer before 2025-08-30, e.g. before SecureBoot was part of the installation. 
 All the commands below are executed as root: `sudo su - `
-Some lines from the output are removed for posterity.
+Some lines from the output are removed for readability.
 
 Make sure all required packages are installed:
 

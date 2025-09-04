@@ -234,6 +234,7 @@ Please see screenshots at the [readme file SecureBoot section](https://github.co
 ![sample screenshot](https://github.com/r0b0/debian-installer/blob/master/readme-files/Screenshot_mok_import_02.png)
 
 After the MOK is enrolled and the OS boots fine with SecureBoot disabled, we can reboot to the EFI firmware and enable it.
+While you are at it, you can also enable Administrator password in the firmware setup.
 
     root@debian13-vm:~# systemctl reboot --firmware-setup
 

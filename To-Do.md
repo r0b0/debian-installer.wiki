@@ -7,9 +7,6 @@
   * /sys/firmware/efi/efivars
   * /run
   * /var/tmp
-* dracut runs 2x in the installer
-  * from kernel post-install
-  * from dracut post-install
 * add a [progressbar](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/progress) to the GUI 
 * use systemd-nspawn instead of manual bind-mounts and chroots - see https://github.com/quantarion/debian-installer-script/blob/main/my_installer.sh
 * allow download of LUKS key file
@@ -18,30 +15,6 @@
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
-
-## flatpack
-from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-native-encryption.sh#L611C1-L629C3
-
-    # Install Flatpak if requested
-    if [ "${ENABLE_FLATPAK}" == "true" ]; then
-        notify "Installing Flatpak"
-        chroot ${target} apt-get install -y flatpak || exit 1
-        if [ "${DESKTOP_ENVIRONMENT}" != "minimal" ]; then
-            # Add Flathub repository
-            chroot ${target} flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo || true
-            
-            # Install appropriate plugin for desktop environment
-            case "${DESKTOP_ENVIRONMENT}" in
-                "gnome")
-                    chroot ${target} apt-get install -y gnome-software-plugin-flatpak || true
-                    ;;
-                "kde")
-                    chroot ${target} apt-get install -y plasma-discover-backend-flatpak || true
-                    ;;
-            esac
-        fi
-    fi
-
 
 # done
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)
@@ -82,3 +55,5 @@ from https://github.com/Anonymo/debian-installer/blob/master/installer-zfs-nativ
   * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1095646
 * ✓ check why grub is installed and remove it - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1086714
   * from the [debian wiki](https://wiki.debian.org/SecureBoot#Secure_Boot_setup_with_systemd-boot)
+* ✓ dracut runs 2x in the installer
+* ✓ flatpack, flathub

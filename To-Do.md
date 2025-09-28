@@ -15,6 +15,8 @@
 * selection between systemd-networkd and network manager
 * internationalization of the GUI
 * save network manager configuration from the live system to the installed system to have wifi connected after the installation
+* flicker-free boot
+* add licensing info to file headers
 
 # done
 * ✓ select packages from backports individually - do not try to use pinning, just run apt install with -t *-backports [b296fe1c](https://github.com/r0b0/debian-installer/commit/b296fe1c5187e8e5317064620af267a25f655d76)

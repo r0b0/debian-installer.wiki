@@ -7,6 +7,7 @@
   * /sys/firmware/efi/efivars
   * /run
   * /var/tmp
+* connect to wifi in the tui
 * add a [progressbar](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/progress) to the GUI 
 * use systemd-nspawn instead of manual bind-mounts and chroots - see https://github.com/quantarion/debian-installer-script/blob/main/my_installer.sh
 * allow download of LUKS key file
